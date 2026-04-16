@@ -1,8 +1,8 @@
-# NovaMFG ICS Security Project
+# GarudaMFG ICS Security Project
 
 **ELEC0138 Security and Privacy — UCL 2025/2026**
 
-Resilient Security: Threat Modeling and Defensive Strategies for NovaMFG Ltd Smart Manufacturing Facility
+Resilient Security: Threat Modeling and Defensive Strategies for GarudaMFG Ltd Smart Manufacturing Facility
 
 ---
 
